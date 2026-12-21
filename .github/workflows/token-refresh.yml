@@ -1,0 +1,21 @@
+name: Threads トークン更新
+
+on:
+  schedule:
+    - cron: "10 18 1,15 * *"   # 毎月1日と15日の 3:00（日本時間）
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: トークンを更新する
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: python3 automation/refresh_token.py
