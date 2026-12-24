@@ -20,7 +20,12 @@
       "eval": "45/50",
       "status": "合格",
       "fp": "73aaa819c6b1",
-      "memo": "停止ボタンと、止めても進んだ分が残ることは2026-12-22に公式ドキュメント（code.claude.com/docs の desktop・interactive-mode）で確認"
+      "memo": "停止ボタンと、止めても進んだ分が残ることは2026-12-22に公式ドキュメント（code.claude.com/docs の desktop・interactive-mode）で確認",
+      "done": {
+        "status": "公開",
+        "at": "12:42",
+        "url": "https://www.threads.com/@aimemo.611/post/DhUQ0Y_EVMK"
+      }
     },
     {
       "slot": "16:00",
