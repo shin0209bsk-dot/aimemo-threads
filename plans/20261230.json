@@ -7,7 +7,12 @@
       "eval": "45/50",
       "status": "合格",
       "fp": "13b48a0e58b2",
-      "memo": "2026-12-23作成。Planが案を先に出すことと、途中の命令でファイルが変わりうることを2026-12-23に公式ドキュメント（code.claude.com/docs の desktop・permission-modes）で確認"
+      "memo": "2026-12-23作成。Planが案を先に出すことと、途中の命令でファイルが変わりうることを2026-12-23に公式ドキュメント（code.claude.com/docs の desktop・permission-modes）で確認",
+      "done": {
+        "status": "公開",
+        "at": "07:30",
+        "url": "https://www.threads.com/@aimemo.611/post/DhjJ4CrIxAE"
+      }
     },
     {
       "slot": "12:00",
