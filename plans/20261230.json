@@ -20,7 +20,12 @@
       "eval": "47/50",
       "status": "合格",
       "fp": "a3d570f6ac19",
-      "memo": "2026-12-23作成。Claudeに質問してもらうやり方を2026-12-23に公式ドキュメント（code.claude.com/docs の best-practices）で確認。片づけの文は例"
+      "memo": "2026-12-23作成。Claudeに質問してもらうやり方を2026-12-23に公式ドキュメント（code.claude.com/docs の best-practices）で確認。片づけの文は例",
+      "done": {
+        "status": "公開",
+        "at": "12:44",
+        "url": "https://www.threads.com/@aimemo.611/post/Dhjt1tplR2W"
+      }
     },
     {
       "slot": "16:00",
