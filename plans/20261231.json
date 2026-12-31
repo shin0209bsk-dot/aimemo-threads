@@ -33,7 +33,12 @@
       "eval": "46/50",
       "status": "合格",
       "fp": "71a42232bf67",
-      "memo": "2026-12-24作成。巻き戻しで戻るもの・戻らないものを2026-12-24に公式ドキュメント（code.claude.com/docs の checkpointing）で確認。使う画面によって開き方がちがうため、開き方は書いていない"
+      "memo": "2026-12-24作成。巻き戻しで戻るもの・戻らないものを2026-12-24に公式ドキュメント（code.claude.com/docs の checkpointing）で確認。使う画面によって開き方がちがうため、開き方は書いていない",
+      "done": {
+        "status": "公開",
+        "at": "17:11",
+        "url": "https://www.threads.com/@aimemo.611/post/DhmxNA2G4ru"
+      }
     }
   ]
 }
