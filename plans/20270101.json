@@ -20,7 +20,12 @@
       "eval": "46/50",
       "status": "合格",
       "fp": "92d58946500c",
-      "memo": "2026-12-25作成。無料プランでもページなどの作成（Artifacts）ができること、使える量に上限があること、Claude Codeは無料プランにないことを2026-12-25に claude.com/pricing で確認。頼み方の文は例で、有料の指示文集には入っていない"
+      "memo": "2026-12-25作成。無料プランでもページなどの作成（Artifacts）ができること、使える量に上限があること、Claude Codeは無料プランにないことを2026-12-25に claude.com/pricing で確認。頼み方の文は例で、有料の指示文集には入っていない",
+      "done": {
+        "status": "公開",
+        "at": "12:47",
+        "url": "https://www.threads.com/@aimemo.611/post/Dho3zjREXr7"
+      }
     },
     {
       "slot": "16:00",
