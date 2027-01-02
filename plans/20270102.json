@@ -33,7 +33,12 @@
       "eval": "46/50",
       "status": "合格",
       "fp": "fe66c79f0a63",
-      "memo": "2026-12-26作成。サイドチャットが会話を読めることと、答えが元の会話に自動で入らないことを2026-12-26に公式ドキュメント（code.claude.com/docs の desktop）で確認。体験として書いていない"
+      "memo": "2026-12-26作成。サイドチャットが会話を読めることと、答えが元の会話に自動で入らないことを2026-12-26に公式ドキュメント（code.claude.com/docs の desktop）で確認。体験として書いていない",
+      "done": {
+        "status": "公開",
+        "at": "16:53",
+        "url": "https://www.threads.com/@aimemo.611/post/Dhr4tAJGxZx"
+      }
     }
   ]
 }
